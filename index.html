@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Glasses — The Future, Focused.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ═══════════════════════════════════════════
+       NAV
+  ═══════════════════════════════════════════ -->
+    <nav class="nav" id="nav">
+      <a href="#" class="nav__logo">AURA</a>
+      <ul class="nav__links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#order">Pre-Order</a></li>
+      </ul>
+      <a href="#order" class="nav__cta">Reserve Now</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" id="hero-eyebrow">
+          Introducing Aura AR — 2025
+        </p>
+        <h1 class="hero__headline" id="hero-headline">
+          The Future,<br /><em>Focused.</em>
+        </h1>
+        <p class="hero__sub" id="hero-sub">
+          Micro-OLED optics. Neural gesture control. All-day battery.<br />
+          The world's first AR glasses that disappear into your life.
+        </p>
+        <div class="hero__actions" id="hero-actions">
+          <a href="#order" class="btn btn--primary">Pre-Order — $499</a>
+          <a href="#features" class="btn btn--ghost">Explore Features ↓</a>
+        </div>
+      </div>
+
+      <!-- SVG glasses illustration -->
+      <div class="hero__visual" id="hero-visual">
+        <svg
+          class="glasses-svg"
+          id="glasses-main"
+          viewBox="0 0 520 220"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-label="Aura AR Glasses front profile"
+        >
+          <!-- Bridge -->
+          <path
+            d="M218 110 Q260 98 302 110"
+            stroke="#e8e8e8"
+            stroke-width="3.5"
+            stroke-linecap="round"
+            fill="none"
+          />
+          <!-- Left temple arm -->
+          <path
+            d="M68 105 Q40 104 14 112"
+            stroke="#c0c0c0"
+            stroke-width="3"
+            stroke-linecap="round"
+            fill="none"
+          />
+          <!-- Right temple arm -->
+          <path
+            d="M452 105 Q480 104 506 112"
+            stroke="#c0c0c0"
+            stroke-width="3"
+            stroke-linecap="round"
+            fill="none"
+          />
+
+          <!-- Left frame -->
+          <rect
+            x="68"
+            y="72"
+            width="150"
+            height="72"
+            rx="20"
+            ry="20"
+            fill="none"
+            stroke="#d4d4d4"
+            stroke-width="3.5"
+          />
+          <!-- Left lens -->
+          <rect
+            x="76"
+            y="80"
+            width="134"
+            height="56"
+            rx="16"
+            ry="16"
+            fill="url(#lensLeft)"
+            opacity="0.9"
+          />
+          <!-- Left lens shimmer -->
+          <ellipse
+            cx="110"
+            cy="96"
+            rx="18"
+            ry="6"
+            fill="white"
+            opacity="0.08"
+            transform="rotate(-15 110 96)"
+          />
+          <!-- Left HUD overlay -->
+          <rect
+            x="86"
+            y="89"
+            width="38"
+            height="22"
+            rx="4"
+            fill="none"
+            stroke="#6ee7ff"
+            stroke-width="0.8"
+            opacity="0.6"
+          />
+          <line
+            x1="86"
+            y1="96"
+            x2="124"
+            y2="96"
+            stroke="#6ee7ff"
+            stroke-width="0.5"
+            opacity="0.4"
+          />
+          <circle cx="170" cy="100" r="3.5" fill="#6ee7ff" opacity="0.7" />
+          <circle
+            cx="170"
+            cy="100"
+            r="7"
+            fill="none"
+            stroke="#6ee7ff"
+            stroke-width="0.6"
+            opacity="0.3"
+          />
+
+          <!-- Right frame -->
+          <rect
+            x="302"
+            y="72"
+            width="150"
+            height="72"
+            rx="20"
+            ry="20"
+            fill="none"
+            stroke="#d4d4d4"
+            stroke-width="3.5"
+          />
+          <!-- Right lens -->
+          <rect
+            x="310"
+            y="80"
+            width="134"
+            height="56"
+            rx="16"
+            ry="16"
+            fill="url(#lensRight)"
+            opacity="0.9"
+          />
+          <!-- Right lens shimmer -->
+          <ellipse
+            cx="344"
+            cy="96"
+            rx="18"
+            ry="6"
+            fill="white"
+            opacity="0.08"
+            transform="rotate(-15 344 96)"
+          />
+          <!-- Right HUD overlay -->
+          <rect
+            x="360"
+            y="89"
+            width="38"
+            height="22"
+            rx="4"
+            fill="none"
+            stroke="#a78bfa"
+            stroke-width="0.8"
+            opacity="0.6"
+          />
+          <line
+            x1="360"
+            y1="96"
+            x2="398"
+            y2="96"
+            stroke="#a78bfa"
+            stroke-width="0.5"
+            opacity="0.4"
+          />
+          <circle cx="320" cy="100" r="3.5" fill="#a78bfa" opacity="0.7" />
+          <circle
+            cx="320"
+            cy="100"
+            r="7"
+            fill="none"
+            stroke="#a78bfa"
+            stroke-width="0.6"
+            opacity="0.3"
+          />
+
+          <!-- Hinge left -->
+          <rect x="64" y="100" width="8" height="10" rx="2" fill="#888" />
+          <!-- Hinge right -->
+          <rect x="448" y="100" width="8" height="10" rx="2" fill="#888" />
+
+          <!-- Sensor dot left temple -->
+          <circle cx="52" cy="105" r="2.5" fill="#6ee7ff" opacity="0.8" />
+          <!-- Sensor dot right temple -->
+          <circle cx="468" cy="105" r="2.5" fill="#a78bfa" opacity="0.8" />
+
+          <defs>
+            <linearGradient
+              id="lensLeft"
+              x1="68"
+              y1="72"
+              x2="218"
+              y2="144"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop offset="0%" stop-color="#1a1f35" stop-opacity="0.95" />
+              <stop offset="100%" stop-color="#0d1020" stop-opacity="0.85" />
+            </linearGradient>
+            <linearGradient
+              id="lensRight"
+              x1="302"
+              y1="72"
+              x2="452"
+              y2="144"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop offset="0%" stop-color="#1a1f35" stop-opacity="0.95" />
+              <stop offset="100%" stop-color="#0d1020" stop-opacity="0.85" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <!-- Floating ambient orbs -->
+        <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+        <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="hero__scroll-cue" id="hero-scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       SCROLL-DRIVEN FEATURES
+  ═══════════════════════════════════════════ -->
+    <section class="features" id="features">
+      <div class="features__sticky-container">
+        <!-- Pinned product visual -->
+        <div class="features__visual" id="features-visual">
+          <svg
+            class="glasses-svg glasses-svg--feature"
+            id="glasses-feature"
+            viewBox="0 0 520 220"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M218 110 Q260 98 302 110"
+              stroke="#e8e8e8"
+              stroke-width="3.5"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M68 105 Q40 104 14 112"
+              stroke="#c0c0c0"
+              stroke-width="3"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M452 105 Q480 104 506 112"
+              stroke="#c0c0c0"
+              stroke-width="3"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <rect
+              x="68"
+              y="72"
+              width="150"
+              height="72"
+              rx="20"
+              ry="20"
+              fill="none"
+              stroke="#d4d4d4"
+              stroke-width="3.5"
+            />
+            <rect
+              x="76"
+              y="80"
+              width="134"
+              height="56"
+              rx="16"
+              ry="16"
+              fill="url(#lensLeftF)"
+              opacity="0.9"
+            />
+            <ellipse
+              cx="110"
+              cy="96"
+              rx="18"
+              ry="6"
+              fill="white"
+              opacity="0.08"
+              transform="rotate(-15 110 96)"
+            />
+            <rect
+              x="86"
+              y="89"
+              width="38"
+              height="22"
+              rx="4"
+              fill="none"
+              stroke="#6ee7ff"
+              stroke-width="0.8"
+              opacity="0.6"
+            />
+            <line
+              x1="86"
+              y1="96"
+              x2="124"
+              y2="96"
+              stroke="#6ee7ff"
+              stroke-width="0.5"
+              opacity="0.4"
+            />
+            <circle cx="170" cy="100" r="3.5" fill="#6ee7ff" opacity="0.7" />
+            <rect
+              x="302"
+              y="72"
+              width="150"
+              height="72"
+              rx="20"
+              ry="20"
+              fill="none"
+              stroke="#d4d4d4"
+              stroke-width="3.5"
+            />
+            <rect
+              x="310"
+              y="80"
+              width="134"
+              height="56"
+              rx="16"
+              ry="16"
+              fill="url(#lensRightF)"
+              opacity="0.9"
+            />
+            <ellipse
+              cx="344"
+              cy="96"
+              rx="18"
+              ry="6"
+              fill="white"
+              opacity="0.08"
+              transform="rotate(-15 344 96)"
+            />
+            <rect
+              x="360"
+              y="89"
+              width="38"
+              height="22"
+              rx="4"
+              fill="none"
+              stroke="#a78bfa"
+              stroke-width="0.8"
+              opacity="0.6"
+            />
+            <line
+              x1="360"
+              y1="96"
+              x2="398"
+              y2="96"
+              stroke="#a78bfa"
+              stroke-width="0.5"
+              opacity="0.4"
+            />
+            <circle cx="320" cy="100" r="3.5" fill="#a78bfa" opacity="0.7" />
+            <rect x="64" y="100" width="8" height="10" rx="2" fill="#888" />
+            <rect x="448" y="100" width="8" height="10" rx="2" fill="#888" />
+            <circle cx="52" cy="105" r="2.5" fill="#6ee7ff" opacity="0.8" />
+            <circle cx="468" cy="105" r="2.5" fill="#a78bfa" opacity="0.8" />
+            <defs>
+              <linearGradient
+                id="lensLeftF"
+                x1="68"
+                y1="72"
+                x2="218"
+                y2="144"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="#1a1f35" stop-opacity="0.95" />
+                <stop offset="100%" stop-color="#0d1020" stop-opacity="0.85" />
+              </linearGradient>
+              <linearGradient
+                id="lensRightF"
+                x1="302"
+                y1="72"
+                x2="452"
+                y2="144"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="#1a1f35" stop-opacity="0.95" />
+                <stop offset="100%" stop-color="#0d1020" stop-opacity="0.85" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="features__visual-glow" aria-hidden="true"></div>
+        </div>
+
+        <!-- Feature panels — scroll through these -->
+        <div class="features__panels">
+          <div class="feature-panel" data-index="0">
+            <div class="feature-panel__inner feature-panel__inner--left">
+              <span class="feature-panel__tag">Display</span>
+              <h2 class="feature-panel__title">Micro-OLED<br />Display</h2>
+              <p class="feature-panel__body">
+                4K resolution packed into a lens the thickness of a credit card.
+                120Hz refresh. True blacks. Your digital layer rendered at
+                retinal density, indistinguishable from reality.
+              </p>
+              <div class="feature-panel__stat">
+                <span class="stat-num">4K</span>
+                <span class="stat-label">per eye</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-panel" data-index="1">
+            <div class="feature-panel__inner feature-panel__inner--right">
+              <span class="feature-panel__tag">Control</span>
+              <h2 class="feature-panel__title">Neural<br />Gestures</h2>
+              <p class="feature-panel__body">
+                Capacitive temple sensors read micro-muscle signals from your
+                fingertips. Pinch, swipe, scroll — no visible movement required.
+                Control your world without lifting a finger.
+              </p>
+              <div class="feature-panel__stat">
+                <span class="stat-num">0.8ms</span>
+                <span class="stat-label">response</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-panel" data-index="2">
+            <div class="feature-panel__inner feature-panel__inner--left">
+              <span class="feature-panel__tag">Optics</span>
+              <h2 class="feature-panel__title">Waveguide<br />Projection</h2>
+              <p class="feature-panel__body">
+                Holographic waveguide glass routes light with zero diffraction
+                loss. Your overlay stays crisp in direct sunlight at 10,000 nit
+                peak brightness, or fades to invisible in darkness.
+              </p>
+              <div class="feature-panel__stat">
+                <span class="stat-num">10K</span>
+                <span class="stat-label">nit peak</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-panel" data-index="3">
+            <div class="feature-panel__inner feature-panel__inner--right">
+              <span class="feature-panel__tag">Battery</span>
+              <h2 class="feature-panel__title">All-Day<br />Power</h2>
+              <p class="feature-panel__body">
+                A solid-state micro-cell woven into the temple arms. 18 hours of
+                mixed AR use. 45-minute fast charge. No bulge, no compromise.
+                Lighter than any glasses you've worn before.
+              </p>
+              <div class="feature-panel__stat">
+                <span class="stat-num">18h</span>
+                <span class="stat-label">battery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       EXPLODED VIEW
+  ═══════════════════════════════════════════ -->
+    <section class="exploded" id="specs">
+      <div class="exploded__header">
+        <p class="section-eyebrow">Engineering</p>
+        <h2 class="section-title">
+          Every layer,<br /><em>engineered to disappear.</em>
+        </h2>
+      </div>
+
+      <div class="exploded__stage">
+        <!-- Layer 1: Outer frame -->
+        <div class="exploded__layer" id="layer-frame" data-depth="0">
+          <svg
+            class="layer-svg"
+            viewBox="0 0 520 220"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <rect
+              x="68"
+              y="72"
+              width="150"
+              height="72"
+              rx="20"
+              fill="none"
+              stroke="#e0e0e0"
+              stroke-width="2.5"
+            />
+            <rect
+              x="302"
+              y="72"
+              width="150"
+              height="72"
+              rx="20"
+              fill="none"
+              stroke="#e0e0e0"
+              stroke-width="2.5"
+            />
+            <path
+              d="M218 110 Q260 98 302 110"
+              stroke="#e0e0e0"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M68 105 Q40 104 14 112"
+              stroke="#b0b0b0"
+              stroke-width="2"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <path
+              d="M452 105 Q480 104 506 112"
+              stroke="#b0b0b0"
+              stroke-width="2"
+              stroke-linecap="round"
+              fill="none"
+            />
+          </svg>
+          <div class="exploded__spec exploded__spec--right">
+            <span class="spec-label">Titanium Frame</span>
+            <span class="spec-detail">Grade 5 aerospace alloy · 18g total</span>
+          </div>
+        </div>
+
+        <!-- Layer 2: Lenses -->
+        <div class="exploded__layer" id="layer-lens" data-depth="1">
+          <svg
+            class="layer-svg"
+            viewBox="0 0 520 220"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <rect
+              x="76"
+              y="80"
+              width="134"
+              height="56"
+              rx="16"
+              fill="url(#lensExL)"
+              opacity="0.85"
+            />
+            <rect
+              x="310"
+              y="80"
+              width="134"
+              height="56"
+              rx="16"
+              fill="url(#lensExR)"
+              opacity="0.85"
+            />
+            <ellipse
+              cx="110"
+              cy="94"
+              rx="20"
+              ry="7"
+              fill="white"
+              opacity="0.06"
+              transform="rotate(-15 110 94)"
+            />
+            <ellipse
+              cx="346"
+              cy="94"
+              rx="20"
+              ry="7"
+              fill="white"
+              opacity="0.06"
+              transform="rotate(-15 346 94)"
+            />
+            <defs>
+              <linearGradient
+                id="lensExL"
+                x1="76"
+                y1="80"
+                x2="210"
+                y2="136"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="#1e2540" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#0a0d1a" stop-opacity="0.8" />
+              </linearGradient>
+              <linearGradient
+                id="lensExR"
+                x1="310"
+                y1="80"
+                x2="444"
+                y2="136"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="#1e2540" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#0a0d1a" stop-opacity="0.8" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="exploded__spec exploded__spec--left">
+            <span class="spec-label">Holographic Waveguide</span>
+            <span class="spec-detail">Diffractive optics · 0.7mm thick</span>
+          </div>
+        </div>
+
+        <!-- Layer 3: Chip / HUD layer -->
+        <div class="exploded__layer" id="layer-chip" data-depth="2">
+          <svg
+            class="layer-svg"
+            viewBox="0 0 520 220"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <!-- Left chip -->
+            <rect
+              x="86"
+              y="89"
+              width="38"
+              height="22"
+              rx="4"
+              fill="none"
+              stroke="#6ee7ff"
+              stroke-width="1"
+              opacity="0.7"
+            />
+            <line
+              x1="86"
+              y1="96"
+              x2="124"
+              y2="96"
+              stroke="#6ee7ff"
+              stroke-width="0.6"
+              opacity="0.5"
+            />
+            <line
+              x1="86"
+              y1="103"
+              x2="124"
+              y2="103"
+              stroke="#6ee7ff"
+              stroke-width="0.6"
+              opacity="0.3"
+            />
+            <circle cx="170" cy="100" r="4" fill="#6ee7ff" opacity="0.6" />
+            <circle
+              cx="170"
+              cy="100"
+              r="9"
+              fill="none"
+              stroke="#6ee7ff"
+              stroke-width="0.6"
+              opacity="0.25"
+            />
+            <!-- Right chip -->
+            <rect
+              x="360"
+              y="89"
+              width="38"
+              height="22"
+              rx="4"
+              fill="none"
+              stroke="#a78bfa"
+              stroke-width="1"
+              opacity="0.7"
+            />
+            <line
+              x1="360"
+              y1="96"
+              x2="398"
+              y2="96"
+              stroke="#a78bfa"
+              stroke-width="0.6"
+              opacity="0.5"
+            />
+            <line
+              x1="360"
+              y1="103"
+              x2="398"
+              y2="103"
+              stroke="#a78bfa"
+              stroke-width="0.6"
+              opacity="0.3"
+            />
+            <circle cx="320" cy="100" r="4" fill="#a78bfa" opacity="0.6" />
+            <circle
+              cx="320"
+              cy="100"
+              r="9"
+              fill="none"
+              stroke="#a78bfa"
+              stroke-width="0.6"
+              opacity="0.25"
+            />
+            <!-- Sensor nodes -->
+            <circle cx="52" cy="105" r="3" fill="#6ee7ff" opacity="0.8" />
+            <circle cx="468" cy="105" r="3" fill="#a78bfa" opacity="0.8" />
+          </svg>
+          <div class="exploded__spec exploded__spec--right">
+            <span class="spec-label">Neural Processing Unit</span>
+            <span class="spec-detail">3nm Aura A1 chip · 12 TOPS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exploded__specs-grid">
+        <div class="spec-card">
+          <span class="spec-card__num">3nm</span>
+          <span class="spec-card__label">Process node</span>
+        </div>
+        <div class="spec-card">
+          <span class="spec-card__num">28g</span>
+          <span class="spec-card__label">Total weight</span>
+        </div>
+        <div class="spec-card">
+          <span class="spec-card__num">IPX4</span>
+          <span class="spec-card__label">Water resistance</span>
+        </div>
+        <div class="spec-card">
+          <span class="spec-card__num">Wi-Fi 7</span>
+          <span class="spec-card__label">Connectivity</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       CTA / PRE-ORDER
+  ═══════════════════════════════════════════ -->
+    <section class="cta-section" id="order">
+      <div class="cta-section__inner">
+        <p class="section-eyebrow">Pre-Order</p>
+        <h2 class="cta-section__title">Own tomorrow,<br /><em>today.</em></h2>
+        <p class="cta-section__sub">
+          Shipping begins Q2 2025. First 1,000 units include lifetime software
+          updates, premium case, and founder membership.
+        </p>
+
+        <div class="pricing-card" id="pricing-card">
+          <div class="pricing-card__badge">Founder Edition</div>
+          <div class="pricing-card__price">
+            <span class="price-amount">$499</span>
+            <span class="price-msrp">MSRP $699</span>
+          </div>
+          <ul class="pricing-card__perks">
+            <li>Aura AR Glasses — Obsidian finish</li>
+            <li>Lifetime Aura OS updates</li>
+            <li>Titanium charging case</li>
+            <li>Founder membership & early access</li>
+          </ul>
+          <button
+            class="btn-preorder"
+            id="preorder-btn"
+            aria-label="Pre-Order Aura Glasses for $499"
+          >
+            <span class="btn-preorder__text">Pre-Order Now</span>
+            <span class="btn-preorder__shine" aria-hidden="true"></span>
+          </button>
+          <p class="pricing-card__note">
+            Fully refundable until shipping · No hidden fees
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <span class="footer__logo">AURA</span>
+        <p class="footer__copy">
+          © 2025 Aura Technologies, Inc. All rights reserved.
+        </p>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
